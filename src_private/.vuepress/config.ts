@@ -35,7 +35,9 @@ export default <UserConfig>defineUserConfig({
 
   theme,
 
-  plugins: [appendDatePlugin(), cachePlugin({ type: "filesystem" })],
+  plugins: [/* appendDatePlugin(),  */cachePlugin({ type: "filesystem" })],
 
   shouldPrefetch: false,
+
+  source: "src_private",
 });

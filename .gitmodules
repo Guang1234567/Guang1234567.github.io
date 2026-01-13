@@ -1,3 +1,7 @@
 [submodule "blog-files"]
 	path = src/.vuepress/public/file
-	url = git@github.com:Mister-Hope/blog-files.git
+	url = https://gh-proxy.org/https://github.com/Mister-Hope/blog-files.git
+
+[submodule "blog-files-private"]
+	path = src_private/.vuepress/public/file
+	url = https://gh-proxy.org/https://github.com/Mister-Hope/blog-files.git

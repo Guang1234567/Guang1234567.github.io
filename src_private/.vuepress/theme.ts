@@ -20,7 +20,7 @@ export default hopeTheme(
 
     repoDisplay: false,
 
-    docsDir: "src",
+    docsDir: "src_private",
 
     locales: {
       "/": {
