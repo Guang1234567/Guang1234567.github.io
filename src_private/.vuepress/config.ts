@@ -1,5 +1,6 @@
 import { appendDatePlugin } from "@vuepress/plugin-append-date";
 import { cachePlugin } from "@vuepress/plugin-cache";
+import { tocPlugin } from "@vuepress/plugin-toc";
 import type { UserConfig } from "vuepress";
 import { defineUserConfig } from "vuepress";
 
@@ -35,7 +36,10 @@ export default <UserConfig>defineUserConfig({
 
   theme,
 
-  plugins: [/* appendDatePlugin(),  */cachePlugin({ type: "filesystem" })],
+  plugins: [
+    /* appendDatePlugin(),  */ cachePlugin({ type: "filesystem" }),
+    tocPlugin({ componentName: "Toc", headersOptions: { levels: [1, 6] } }),
+  ],
 
   shouldPrefetch: false,
 
